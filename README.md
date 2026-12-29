@@ -43,4 +43,4 @@ Atlanta Country Club (GA) · Pete Dye Golf Club (WV) · Westchester Country Club
 - **Email:** gcorlett@tdigolf.com
 - **Website:** [tdigolf.com](https://tdigolf.com/)
 
-[LinkedIn](https://www.linkedin.com/company/tdi-golf-us/) · [YouTube](https://www.youtube.com/@XGD_Systems) · [Instagram](https://www.instagram.com/xgdsystems/)
+[LinkedIn](https://www.linkedin.com/company/tdi-golf-us/) · [Twitter](https://x.com/TDI_Golf) · [Instagram](https://www.instagram.com/tdigolf_/)
